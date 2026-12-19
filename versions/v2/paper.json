@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 78152,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "6164ef40e6fd3fee234eec0886a94ae0f8d2262ec4e9f35d80084a373923f363",
+      "sha256": "6164ef40e6fd3fee234eec0886a94ae0f8d2262ec4e9f35d80084a373923f363"
+    },
+    "source": {
+      "bytes": 6766,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7db02971495b19f2c5b797b5c22e212c3270fa8ee431667779ee2eed224f22a0",
+      "sha256": "7db02971495b19f2c5b797b5c22e212c3270fa8ee431667779ee2eed224f22a0"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending the path argument of Ouattara and Savadogo (2020, Lemma 2.3), we answer Question 15 of Kaygorodov, Martín González and Viruel (arXiv:2610.22248v1, §2.2.2, p. 22) over every field: nilness is equivalent to acyclicity, and bounded principal index implies nilpotence even without finite generation. In a nil evolution algebra the principal powers of each degree span all left-associated products of that degree. This gives Bergman’s sharp bound 2^(N−2)+1 on the nilpotency index when x^N = 0 identically and N ≥ 2. For continuous products with a natural Schauder basis on a Banach space, nilness alone forces a uniform bound on walk length.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "0682f6a7942cabd8f4b4592c0f3be8693ac87fbc",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 78152,
+      "sha256": "6164ef40e6fd3fee234eec0886a94ae0f8d2262ec4e9f35d80084a373923f363",
+      "url": "/api/v1/collected-papers/kmv-2026-question-15-bounded-principal-nil/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T12:47:10.040129321Z",
+    "record": "kmv-2026-question-15-bounded-principal-nil",
+    "repository_name": "10.5281-zenodo.25417654-nil-versus-nilpotent-evolution-algebras-in-arbitrary-dimension-extending",
+    "source": {
+      "bytes": 6766,
+      "sha256": "7db02971495b19f2c5b797b5c22e212c3270fa8ee431667779ee2eed224f22a0",
+      "url": "/api/v1/collected-papers/kmv-2026-question-15-bounded-principal-nil/files/source?version=2"
+    },
+    "title": "Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T12:47:10.040129321Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "kmv-2026-question-15-bounded-principal-nil"
+  }
+}

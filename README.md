@@ -1,21 +1,31 @@
-# Mathesis paper template
+# Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel
 
-One repository for one exact Mathesis paper version. This template has no selected paper or public books. The pinned upstream examples remain in `books/` for local reference and are hidden from every publication command.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+Extending the path argument of Ouattara and Savadogo (2020, Lemma 2.3), we answer Question 15 of Kaygorodov, Martín González and Viruel (arXiv:2610.22248v1, §2.2.2, p. 22) over every field: nilness is equivalent to acyclicity, and bounded principal index implies nilpotence even without finite generation. In a nil evolution algebra the principal powers of each degree span all left-associated products of that degree. This gives Bergman’s sharp bound 2^(N−2)+1 on the nilpotency index when x^N = 0 identically and N ≥ 2. For continuous products with a natural Schauder basis on a Banach space, nilness alone forces a uniform bound on walk length.
 
-Start an executable Lean workspace with pinned Mathlib and trusted proof CI:
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 2
+- Mathesis record: [kmv-2026-question-15-bounded-principal-nil](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-2026-question-15-bounded-principal-nil?version=2)
 
-```sh
-bash docs/layer-mathesis/mathesis harness-setup --repository OWNER/PAPER --branch main
-```
+## How to cite
 
-[Runnable harness, exact source admission and tests](docs/layer-mathesis/HARNESS.md) ·
-[Contribute a proof with your editor or AI · 提交证明](docs/layer-mathesis/CONTRIBUTE.md).
-One main theorem is optional; a paper may have multiple targets. Trureturing is
-an optional pinned profile. The included Lean demo is a non-credit engineering
-test, separate from the research registry.
+Haobo Ma, Wenlin Zhang (2026). Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-2026-question-15-bounded-principal-nil?version=2
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+## Statement progress
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean) | No public receipt |
+| Lemma (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean) | No public receipt |
+| Corollary (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean) | No public receipt |
+| Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean) | No public receipt |
+| Proposition (s5) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean) | No public receipt |
+| Corollary (s6) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/0682f6a7942cabd8f4b4592c0f3be8693ac87fbc/D5/S3/QuadraticForms/EvolutionAlgebras/PrincipalNilGraph.lean) | No public receipt |
+
+## Prove a result from this paper
+
+For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
+
+Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.
