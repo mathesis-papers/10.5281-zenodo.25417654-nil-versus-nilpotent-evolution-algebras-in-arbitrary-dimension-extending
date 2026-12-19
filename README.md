@@ -5,13 +5,15 @@
 Extending the path argument of Ouattara and Savadogo (2020, Lemma 2.3), we answer Question 15 of Kaygorodov, Martín González and Viruel (arXiv:2610.22248v1, §2.2.2, p. 22) over every field: nilness is equivalent to acyclicity, and bounded principal index implies nilpotence even without finite generation. In a nil evolution algebra the principal powers of each degree span all left-associated products of that degree. This gives Bergman’s sharp bound 2^(N−2)+1 on the nilpotency index when x^N = 0 identically and N ≥ 2. For continuous products with a natural Schauder basis on a Banach space, nilness alone forces a uniform bound on walk length.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25417655](https://doi.org/10.5281/zenodo.25417655)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25417654](https://doi.org/10.5281/zenodo.25417654)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [kmv-2026-question-15-bounded-principal-nil](https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-2026-question-15-bounded-principal-nil?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/kmv-2026-question-15-bounded-principal-nil?version=2
+Haobo Ma, Wenlin Zhang (2026). Nil versus nilpotent evolution algebras in arbitrary dimension: extending Ouattara and Savadogo to answer Kaygorodov, Martín González and Viruel. Mathesis, version 2. https://doi.org/10.5281/zenodo.25417655
 
 ## Statement progress
 
